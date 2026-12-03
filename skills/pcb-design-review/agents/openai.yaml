@@ -1,0 +1,4 @@
+interface:
+  display_name: "PCB 设计与制板审查"
+  short_description: "审查原理图、器件接口、PCB布局走线和最终打板文件"
+  default_prompt: "使用 $pcb-design-review 核对这块板的原理图、PCB 布局走线及当前阶段的交付结果。"
